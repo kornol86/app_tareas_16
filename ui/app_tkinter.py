@@ -7,8 +7,8 @@ class App(tk.Tk):
         self.servicio = servicio
 
         self.title("Lista de Tareas")
-        self.geometry("500x400")
-        self.config(bg="#f4f6f9")
+        self.geometry("600x500")
+        self.config(bg="#74a2e7")
 
         self.crear_widgets()
         self.bind_eventos()
@@ -20,7 +20,7 @@ class App(tk.Tk):
         titulo = tk.Label(self,
                           text="Lista de Tareas",
                           font=("Segoe UI", 18, "bold"),
-                          bg="#f4f6f9")
+                          bg="#74a2e7")
         titulo.pack(pady=10)
 
         self.entry_tarea = tk.Entry(self, width=40, font=("Segoe UI", 10))
@@ -45,7 +45,7 @@ class App(tk.Tk):
                   bg="#c62828", fg="white",
                   width=10).grid(row=0, column=2, padx=5)
 
-        self.lista = tk.Listbox(self, width=50, height=12, font=("Segoe UI", 10))
+        self.lista = tk.Listbox(self, width=60, height=15, font=("Segoe UI", 10))
         self.lista.pack(pady=10)
 
     # =========================
